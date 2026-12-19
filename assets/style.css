@@ -157,3 +157,14 @@ section.alt { background: var(--bg-alt); }
   .cta { padding: 36px 28px; }
   .sheet th, .sheet td { padding: 9px 10px; }
 }
+
+/* Bundle feature */
+.bundle { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; background: var(--ink); color: #fff; border-radius: var(--radius); padding: 36px 40px; margin-bottom: 24px; }
+.bundle-copy { flex: 1 1 420px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.bundle h3 { color: #fff; font-size: 1.6rem; }
+.bundle p { margin: 0; color: #D1D5DB; max-width: 60ch; }
+.bundle-tag { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soft); }
+.bundle .btn:focus-visible { outline-color: #fff; }
+.bundle-count { display: flex; flex-direction: column; align-items: center; font-weight: 700; color: var(--soft); font-size: 1.1rem; }
+.bundle-count span { font-size: 5rem; line-height: 1; color: #fff; letter-spacing: -0.04em; }
+@media (max-width: 560px) { .bundle { padding: 28px 24px; } .bundle-count { display: none; } }
