@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers settings for xlentsheets.co.uk (a static site, no Worker script)
+  "name": "xlentsheets-site",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": ".",
+    // Serve 404.html for pages that don't exist, with a real 404 status
+    "not_found_handling": "404-page"
+  },
+  // Needed so Cloudflare can build previews of pull request branches
+  "previews": {}
+}
