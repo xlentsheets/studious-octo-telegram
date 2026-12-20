@@ -48,6 +48,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 
 <main id="main">
+  <div class="deadline" data-hide-from="2027-02-01">
+    <div class="wrap"><strong>Self Assessment deadline: 31 January 2027.</strong> File your 2025/26 return online and pay any tax due. Then get ahead for 2026/27 with <a href="#paid">our templates</a>, or start with the <a href="#free">free ones</a>.</div>
+  </div>
+  <script>
+    (function () {
+      var el = document.querySelector('[data-hide-from]');
+      if (el && new Date() >= new Date(el.getAttribute('data-hide-from') + 'T00:00:00')) el.parentNode.removeChild(el);
+    })();
+  </script>
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">

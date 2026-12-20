@@ -173,3 +173,9 @@ section.alt { background: var(--bg-alt); }
 .promo { line-height: 1.9; margin: 0 0 24px; padding: 16px 20px; background: var(--tint); border: 1px dashed var(--blue); border-radius: var(--radius); color: var(--ink); }
 .promo-tag { font-weight: 700; color: var(--blue); margin-right: 6px; }
 .promo .code { font-family: inherit; letter-spacing: 0.08em; background: #fff; border: 1px solid var(--soft); border-radius: 8px; padding: 2px 10px; }
+
+/* Seasonal deadline strip */
+.deadline { background: var(--ink); color: #E5E7EB; font-size: 0.95rem; padding: 12px 0; }
+.deadline strong { color: #fff; }
+.deadline a { color: var(--soft); font-weight: 700; }
+.deadline a:hover { color: #fff; }
